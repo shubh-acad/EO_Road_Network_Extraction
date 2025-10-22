@@ -1,3 +1,7 @@
+# EO Road Network Extraction
+This application extracts the road network for a particular area,the coordinates of which are enetered by the user and the buffer distance to be entered by the user.
+NOTE : AWS credentials are required to download the data.
+
 
 ## Directory Structure
 This section clearly mentions the directory structure utilised to run this  project.
